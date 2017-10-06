@@ -7,3 +7,5 @@ I have previously worked at [Icon Interactive](http://www.iconinteractive.com/) 
 This repository if for cs5610, the graduate web development course at Northeastern.
 
 Checkout my inclass webdev project [here](https://webdev-bateman-spencer.herokuapp.com/assets/index.html)
+
+Checkout my out my personal team webdev project description [here](https://docs.google.com/document/d/16MeghDGcKFpVvpTa3VdbIOvTmNSwLYoGWCZQCg3koFU/edit)
